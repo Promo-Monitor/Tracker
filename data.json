@@ -398,6 +398,41 @@
    ],
    "processed_on": "2026-11-28",
    "note": "sursa: kaufino.com/ro/profi"
+  },
+  {
+   "key": "Kaufland|RO_ro_Magazine3_3400_RO49-OC3",
+   "retailer": "Kaufland",
+   "catalog_id": "RO_ro_Magazine3_3400_RO49-OC3",
+   "title": "Revistă 02.12–08.12 (magazine selectate)",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "pages": 16,
+   "hit_pages": [],
+   "processed_on": "2026-11-30"
+  },
+  {
+   "key": "Kaufland|RO_ro_Wrapper2_3400_RO49-CL4",
+   "retailer": "Kaufland",
+   "catalog_id": "RO_ro_Wrapper2_3400_RO49-CL4",
+   "title": "Catalog 02.12–08.12 (wrapper)",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-08",
+   "pages": 32,
+   "hit_pages": [],
+   "processed_on": "2026-11-30"
+  },
+  {
+   "key": "Kaufland|RO_ro_Magazine2_3400_RO49-CL6",
+   "retailer": "Kaufland",
+   "catalog_id": "RO_ro_Magazine2_3400_RO49-CL6",
+   "title": "Revistă Crăciun 02.12–15.12",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-15",
+   "pages": 22,
+   "hit_pages": [
+    20
+   ],
+   "processed_on": "2026-11-30"
   }
  ],
  "promos": [
@@ -4425,8 +4460,43 @@
    "detected_on": "2026-11-28",
    "img": "img/115.jpg",
    "price_per_l": 5.33
+  },
+  {
+   "id": 116,
+   "retailer": "Kaufland",
+   "catalog_id": "RO_ro_Magazine2_3400_RO49-CL6",
+   "catalog_title": "Revistă Crăciun 02.12–15.12",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-15",
+   "page": 20,
+   "category": "SSD",
+   "company": "PepsiCo",
+   "brand": "Pepsi",
+   "product": "PEPSI Zero Zahăr 6x0,33 l doză",
+   "pack_type": "CAN",
+   "pack_size_l": 0.33,
+   "pieces": 6,
+   "promo_price": 0.01,
+   "regular_price": null,
+   "discount_pct": null,
+   "mechanic": "0,01 lei/bucata cu puncte XTRA (activează cuponul, -2820 puncte)",
+   "condition": "Kaufland Card XTRA – 2820 puncte",
+   "page_image": "https://imgproxy.leaflets.schwarz/8xoKFkZRNFfEzepeGxWN_qVllPWLMDHM085NuAP9ebI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjExY2YtMzI0Zi03MzRmLTg5YWQtZTExNThiZjMzNWU4L3BhZ2UtMjBfMjE4NGUyNDRiNTJjY2U5OGQ4YTkyNjZiYjcyMGNkNmMucG5n.jpg",
+   "page_w": 1496,
+   "page_h": 2400,
+   "crop": [
+    0.5,
+    0.23,
+    0.93,
+    0.57
+   ],
+   "viewer_url": "https://leaflets.kaufland.com/ro-RO/RO_ro_Magazine2_3400_RO49-CL6/view/flyer/page/20",
+   "note": "Pagina „Crăciunul este când ai produse XTRA la 0,01 lei/bucata”; oferta e valabilă până la 19.01.2027, în limita stocului",
+   "detected_on": "2026-11-30",
+   "img": "img/116.jpg",
+   "price_per_l": 0.005
   }
  ],
- "updated": "2026-11-28 10:04",
+ "updated": "2026-11-30 21:20",
  "retailers_blocked": []
 }
