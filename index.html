@@ -112,7 +112,9 @@ function init(){
   ["co","re","pe","q"].forEach(id=>$(id).addEventListener("input",render));
   const up=D.updated?D.updated.slice(8,10)+"."+D.updated.slice(5,7)+" "+D.updated.slice(11,16):"";
   $("sub").textContent=`Actualizat ${up} · ${D.promos.length} apariții · ${D.catalogs.length} cataloage · se actualizează zilnic la 07:00`;
-  $("foot").innerHTML=`Surse: cataloagele online Lidl, Kaufland, Carrefour, Mega Image, Penny; Profi prin Kaufino.com (site-ul Profi blochează accesul automat). ${D.retailers_blocked&&D.retailers_blocked.length?"În așteptare: "+esc(D.retailers_blocked.join(", "))+" (site protejat anti-bot).":""} Prețurile promo „al 2-lea la -X%” sunt per bucată, în combinație.`;
+  const bl=D.retailers_blocked||[],auK=!bl.includes("Auchan")&&D.catalogs.some(c=>c.retailer==="Auchan"&&/kaufino/i.test(c.note||""));
+  const dir=["Lidl","Kaufland","Carrefour","Mega Image","Penny",...(!auK&&!bl.includes("Auchan")?["Auchan"]:[])],kf=["Profi",...(auK?["Auchan"]:[])];
+  $("foot").innerHTML=`Surse: cataloagele online ${dir.join(", ")}; ${kf.join(" și ")} prin Kaufino.com (${kf.length>1?"site-urile lor blochează":"site-ul Profi blochează"} accesul automat). ${D.retailers_blocked&&D.retailers_blocked.length?"În așteptare: "+esc(D.retailers_blocked.join(", "))+" (site protejat anti-bot).":""} Prețurile promo „al 2-lea la -X%” sunt per bucată, în combinație.`;
   render();
 }
 $("copy").onclick=async()=>{
